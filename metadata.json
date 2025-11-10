@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of Copy of Copy of Copy of Quản Lý CLB Bida Chuyên Nghiệp",
+  "description": "Một hệ thống quản lý toàn diện cho câu lạc bộ bida, bao gồm quản lý bàn, tính tiền, báo cáo và bộ công cụ Gemini AI mạnh mẽ cho các tác vụ như tạo nội dung, phân tích và trò chuyện thời gian thực.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
